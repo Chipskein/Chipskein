@@ -1,9 +1,9 @@
 
 
-<img src="https://media.giphy.com/media/oZDd8XHJeHive/giphy.gif" width="1000"/>
+<img src="https://i.pinimg.com/originals/ce/2b/78/ce2b78a05838ef311c0868bb2fca0494.gif" width="1000"/>
 <!--
 **Chipskein/Chipskein** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+https://i.pinimg.com/originals/ce/2b/78/ce2b78a05838ef311c0868bb2fca0494.gif
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
