@@ -1,6 +1,6 @@
 
 
-<img src="https://i.pinimg.com/originals/ce/2b/78/ce2b78a05838ef311c0868bb2fca0494.gif" width="1000"/>
+<img src="https://media.tenor.com/images/57782f2bad1b536d292a70d52c40f560/tenor.gif" width="300"/>
 <!--
 **Chipskein/Chipskein** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 https://i.pinimg.com/originals/ce/2b/78/ce2b78a05838ef311c0868bb2fca0494.gif
