@@ -30,9 +30,5 @@
 <img align="left" src="https://dcbadge.vercel.app/api/shield/452251345148444693" />
 
 <br />
-<br />
-
-## Estatísticas no GitHub
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Chipskein&show_icons=true&count_private=true&theme=dracula)
 
 [email]: mailto:abfn0905@gmail.com
