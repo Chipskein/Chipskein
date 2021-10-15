@@ -26,6 +26,8 @@
 ### Contato:
 
 [<img align="left" width="30px" src="https://github.com/VictorAmaral22/VictorAmaral22/blob/master/gmail.png" />][email]
+![](https://dcbadge.vercel.app/api/shield/452251345148444693)
+
 <br />
 <br />
 
