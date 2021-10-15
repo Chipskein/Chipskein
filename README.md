@@ -1,7 +1,7 @@
 # Opa!
-### Status:
+### Sobre mim
 * Cursando 3 ano em Técnico de Informática para Internet no IFRS - Campus Rio Grande
-* Desenvolvedor Voluntário no App Qlocal
+* Desenvolvedor Voluntário no App Qlocal 
 ### Ferramentas/Linguagens/Bibliotecas/Sistemas que estou usando ou já utilizei:
 <img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" /><img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
 <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
@@ -26,13 +26,12 @@
 ### Contato:
 
 [<img align="left" width="30px" src="https://github.com/VictorAmaral22/VictorAmaral22/blob/master/gmail.png" />][email]
-![](https://dcbadge.vercel.app/api/shield/452251345148444693)
+<img align="left" src="https://dcbadge.vercel.app/api/shield/452251345148444693" />
 
 <br />
 <br />
 
 ## Estatísticas no GitHub
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Chipskein&show_icons=true&count_private=true&theme=dracula)
-
 
 [email]: mailto:abfn0905@gmail.com
