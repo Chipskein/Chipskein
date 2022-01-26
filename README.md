@@ -26,8 +26,10 @@
 ### Contato:
 
 [<img align="left" width="30px" src="https://github.com/VictorAmaral22/VictorAmaral22/blob/master/gmail.png" />][email]
+[<img align="left" width="30px" src="https://github.com/VictorAmaral22/VictorAmaral22/blob/master/linkedin.png" />][linkedin]
 <img align="left" src="https://dcbadge.vercel.app/api/shield/452251345148444693" />
 
 <br />
 
 [email]: mailto:abfn0905@gmail.com
+[linkedin]: https://www.linkedin.com/in/bruno-nascimento-3a7820223/
