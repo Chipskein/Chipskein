@@ -1,4 +1,4 @@
-# ✌️Opa,Tranqulo✌️
+# ✌️Opa,Tranquilo✌️
 ### Sobre mim 👇
 * Cursando Técnico de Informática para Internet no IFRS - Campus Rio Grande
 * Desenvolvedor FullStack Voluntário no App Qlocal 
