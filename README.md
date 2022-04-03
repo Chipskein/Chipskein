@@ -1,6 +1,6 @@
 # ✌️ Opa
 ### About 👇
-* Studyng TI at [IFRS - Campus Rio Grande](https://ifrs.edu.br/riogrande/)
+* Studyng IT at [IFRS - Campus Rio Grande](https://ifrs.edu.br/riogrande/)
 * Voluntaire FullStack Developer  at [Qlocal-Acessivél](https://github.com/Qlocal-Acessivel) 
 * Backend Developer at [Aired](https://aired.com.br/)
 <!-- ### [Portifolio]("https://github.com/Chipskein/portifolio") Desenvolver-->
