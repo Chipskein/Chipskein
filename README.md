@@ -15,8 +15,9 @@
 
 #
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Chipskein&show_icons=true&theme=tokyonight)
+<!--
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chipskein&theme=tokyonight" align="right"/>
-
+-->
 #
 [email]: mailto:abfn0905@gmail.com
 [linkedin]: https://www.linkedin.com/in/bruno-nascimento-3a7820223/
