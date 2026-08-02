@@ -34,7 +34,3 @@ Back-end developer with 5 years of experience building APIs, microservices and E
 - Handle **infrastructure, CI/CD and deployment** on AWS, Azure, GCP and VPS
 
 ---
-
-## 📊 GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Chipskein&show_icons=true&hide_border=true)
