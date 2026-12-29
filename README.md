@@ -10,14 +10,7 @@ Every place on the island is somewhere I've worked. You can take the tour or dri
 
 [![A low-poly island with a school, a farm, a shop, a factory and a fishing boat](island.png)](https://chipskein.github.io/brunoafdon/en/3d/)
 
-Prefer plain text? [Simple version](https://chipskein.github.io/brunoafdon/en/) · [PDF](https://chipskein.github.io/brunoafdon/Bruno_Nascimento_Resume_EN.pdf) · [Em português](https://chipskein.github.io/brunoafdon/)
-
-## What I work with
-
-- **Back end:** TypeScript, Node.js, NestJS, Python, FastAPI, Go
-- **Front end and mobile:** Angular, React, React Native
-- **Data:** PostgreSQL, SQL Server, MySQL/MariaDB, Redis
-- **Infrastructure:** Docker, Nginx, GitHub Actions, Cloudflare, AWS, Azure, GCP
+Prefer plain text? [Simple version](https://chipskein.github.io/brunoafdon/en/) 
 
 ## Get in touch
 
