@@ -4,7 +4,7 @@ I'm a full-stack developer from Rio Grande, in the south of Brazil. For the past
 
 I currently work at Oficina5, adapting a management system to each customer and connecting it to the tools they already use.
 
-### [Explore my résumé as a 3D island](https://chipskein.github.io/brunoafdon/en/3d/)
+### [Explore my resume as a 3D island](https://chipskein.github.io/brunoafdon/en/3d/)
 
 Every place on the island is somewhere I've worked. You can take the tour or drive the little truck around (it does backflips).
 
