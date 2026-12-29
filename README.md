@@ -1,36 +1,24 @@
-# Hi, I'm Bruno 👋
+# Hi, I'm Bruno
 
-**Back-end Developer** · **DevOps / Cloud** · **APIs & Integrations**
+I'm a full-stack developer from Rio Grande, in the south of Brazil. For the past 5 years I've been building software for farms, fishing vessels, small shops and factories. I like working close to the real problem: understanding how people do things today and building something that fits their routine.
 
-Back-end developer with 5 years of experience building APIs, microservices and ERP integrations in **Python, Node.js and Go**. Focused on performance, scalability and clean, maintainable systems — with hands-on DevOps, CI/CD and cloud (AWS, Azure, GCP).
+I currently work at Oficina5, adapting a management system to each customer and connecting it to the tools they already use.
 
-📍 Rio Grande, RS — Brazil  ·  📫 chipskein.dev@gmail.com  ·  🔗 [LinkedIn](https://linkedin.com/in/brunoafdon)
+### [Explore my résumé as a 3D island](https://chipskein.github.io/brunoafdon/en/3d/)
 
----
+Every place on the island is somewhere I've worked. You can take the tour or drive the little truck around (it does backflips).
 
-## 🛠️ Tech Stack
+[![A low-poly island with a school, a farm, a shop, a factory and a fishing boat](island.png)](https://chipskein.github.io/brunoafdon/en/3d/)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+Prefer plain text? [Simple version](https://chipskein.github.io/brunoafdon/en/) · [PDF](https://chipskein.github.io/brunoafdon/Bruno_Nascimento_Resume_EN.pdf) · [Em português](https://chipskein.github.io/brunoafdon/)
 
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+## What I work with
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+- **Back end:** TypeScript, Node.js, NestJS, Python, FastAPI, Go
+- **Front end and mobile:** Angular, React, React Native
+- **Data:** PostgreSQL, SQL Server, MySQL/MariaDB, Redis
+- **Infrastructure:** Docker, Nginx, GitHub Actions, Cloudflare, AWS, Azure, GCP
 
----
+## Get in touch
 
-## 🚀 What I do
-
-- Design and maintain **REST APIs and microservices**
-- Optimize **performance and scalability** (async queues, memory tuning)
-- Build **integrations** with ERPs, payments and external services
-- Handle **infrastructure, CI/CD and deployment** on AWS, Azure, GCP and VPS
-
----
+[LinkedIn](https://www.linkedin.com/in/brunoafdon) · [chipskein.dev@gmail.com](mailto:chipskein.dev@gmail.com)
