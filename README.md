@@ -6,7 +6,7 @@ I currently work at Oficina5, adapting a management system to each customer and 
 
 ### [Explore my resume as a 3D island](https://chipskein.github.io/brunoafdon/en/3d/)
 
-Every place on the island is somewhere I've worked. You can take the tour or drive the little truck around (it does backflips).
+Every place on the island is somewhere I've worked. You can take the tour or drive the little truck around.
 
 [![A low-poly island with a school, a farm, a shop, a factory and a fishing boat](island.png)](https://chipskein.github.io/brunoafdon/en/3d/)
 
